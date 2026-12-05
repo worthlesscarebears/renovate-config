@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "platform": "github",
+  "onboarding": true,
+  "onboardingConfig": {
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": [
+      "local>worthlesscarebears/renovate-config"
+    ]
+  },
+  "autodiscover": true,
+  "autodiscoverFilter": [
+    "worthlesscarebears/*"
+  ],
+  "requireConfig": "required",
+  "inheritConfig": true,
+  "inheritConfigRepoName": "{{parentOrg}}/renovate-config",
+  "inheritConfigFileName": "org-inherited-config.json",
+  "inheritConfigStrict": true,
+  "platformCommit": "enabled"
+}
