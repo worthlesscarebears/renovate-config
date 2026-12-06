@@ -55,7 +55,8 @@
         "!worthlesscarebears/**",
         "!ghcr.io/worthlesscarebears/**",
         "!github.com/worthlesscarebears/**",
-        "!allianceauth-georgeforge"
+        "!allianceauth-georgeforge",
+        "!worthlesscarebears-allianceauth-buyback-program"
       ],
       "minimumReleaseAge": "3 days",
       "minimumReleaseAgeBehaviour": "timestamp-optional"
