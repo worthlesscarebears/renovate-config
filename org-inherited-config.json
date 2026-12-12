@@ -9,10 +9,13 @@
   ],
   "rebaseWhen": "conflicted",
   "platformAutomerge": true,
-  "vulnerabilityAlerts": {
-    "enabled": false
-  },
   "osvVulnerabilityAlerts": true,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "* * * * 1"
+    ]
+  },
   "packageRules": [
     {
       "description": "Automerge non-major updates via squash PR",
@@ -20,7 +23,8 @@
         "digest",
         "pin",
         "patch",
-        "minor"
+        "minor",
+        "lockFileMaintenance"
       ],
       "automerge": true,
       "automergeType": "pr",
